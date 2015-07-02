@@ -1,0 +1,13 @@
+Menu class can be used for creating a simple window with various buttons (Options), and add an action to each button.
+
+_Example:_
+
+![](https://github.com/TheAIR20/Anvil/blob/master/images/MenuExample.png)
+
+
+### **Available methods:**
+
+ ·**addButton**: Adds a button to the menu with a text. It's necessary to give it an ActionListener with the action performed by the button (like creating another window).
+
+
+ ·**addImage**: Adds an image given the path of the file which could be an icon for the window.
