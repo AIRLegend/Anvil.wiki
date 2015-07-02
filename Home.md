@@ -6,9 +6,8 @@ Anvil project is thought  to be a complete suite of classes for Java (swing) GUI
 
 1. [Menu Class](https://github.com/TheAIR20/Anvil/wiki/Menu-Class)
 
-2. _**Message**_
+2. [Message Class](https://github.com/TheAIR20/Anvil/wiki/Message-Class)
 
-3. _**DataInput**_
-
+3. [DataInput Class](https://github.com/TheAIR20/Anvil/wiki/DataInput-Class)
 
 ***
