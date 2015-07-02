@@ -4,8 +4,10 @@ Anvil project is thought  to be a complete suite of classes for Java (swing) GUI
 
 ***
 
-1. _**Menu**_
+1. [Menu Class](https://github.com/TheAIR20/Anvil/wiki/Menu-Class)
+
 2. _**Message**_
+
 3. _**DataInput**_
 
 
