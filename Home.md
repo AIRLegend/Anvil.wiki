@@ -1,6 +1,7 @@
 # Welcome to the Anvil wiki!
 
-Anvil project is thought  to be a complete suite of classes for Java (swing) GUI Implementation. Currently, only three classes are available:
+Anvil project is thought  to be a complete suite of classes for Java (swing) GUI Implementation. 
+Here, you can find the list with all the classes and the description of some of their methods:
 
 ***
 
@@ -9,5 +10,7 @@ Anvil project is thought  to be a complete suite of classes for Java (swing) GUI
 2. [Message Class](https://github.com/TheAIR20/Anvil/wiki/Message-Class)
 
 3. [DataInput Class](https://github.com/TheAIR20/Anvil/wiki/DataInput-Class)
+
+4. [WindowFromImage Class](https://github.com/TheAIR20/Anvil/wiki/WindowFromImage-Class)
 
 ***
