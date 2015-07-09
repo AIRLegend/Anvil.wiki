@@ -13,3 +13,7 @@ This class uses a "sub-class" called _ImagePanel_ which stands for creating a Pa
 
 
  ·**addButton**: Adds a button and placed in the desired place of the window given the path and the "coordinates".
+
+ ·**addHTMLFrame**: Adds a frame with html content given an URL (web page or local).
+
+ ·**updateHTMLFrame**: Finds the frame with the oldURL and "refresh" it with the new URL.
