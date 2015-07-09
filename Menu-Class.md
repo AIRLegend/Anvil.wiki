@@ -11,3 +11,7 @@ _Example:_
 
 
  ·**addImage**: Adds an image given the path of the file which could be an icon for the window.
+
+ ·**addHTMLFrame**: Adds a frame with html content given an URL (web page or local).
+
+ ·**updateHTMLFrame**: Finds the frame with the oldURL and "refresh" it with the new URL.
