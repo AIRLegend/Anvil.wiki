@@ -1,7 +1,7 @@
 # Welcome to the Anvil wiki!
 
 Anvil project is thought  to be a complete suite of classes for Java (swing) GUI Implementation. 
-Here, you can find the list with all the classes and the description of some of their methods:
+Here, you can find the list with all main the classes and the description of some of their methods:
 
 ***
 
