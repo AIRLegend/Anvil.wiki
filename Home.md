@@ -13,4 +13,6 @@ Here, you can find the list with all main the classes and the description of som
 
 4. [WindowFromImage Class](https://github.com/TheAIR20/Anvil/wiki/WindowFromImage-Class)
 
+5. [DataCheckPanel Class](https://github.com/TheAIR20/Anvil/wiki/DataCheckPanel-Class)
+
 ***
