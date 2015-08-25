@@ -15,3 +15,5 @@ _Example:_
  ·**addHTMLFrame**: Adds a frame with html content given an URL (web page or local).
 
  ·**updateHTMLFrame**: Finds the frame with the oldURL and "refresh" it with the new URL.
+
+ ·**addCheckBoxPanel**: Adds a DataCheckPanel to the window . (See [DataCheckPanel Class](https://github.com/TheAIR20/Anvil/wiki/DataCheckPanel-Class) )
