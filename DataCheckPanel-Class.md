@@ -2,7 +2,7 @@ Class which represent a panel with checkboxes.
 
 _Example:_
 
-![](https://github.com/TheAIR20/Anvil/blob/master/images/DataCheckPanel.png)
+![](http://airlegend.github.io/Anvil/example-images/DataCheckPanel.png)
 
 
 
