@@ -2,7 +2,7 @@ This class creates a little message window.
 
 _Example:_
 
-![](https://github.com/TheAIR20/Anvil/blob/master/images/MessageExample.png)
+![](http://airlegend.github.io/Anvil/example-images/MessageExample.png)
 
 There are several types of message identified by their ID in the constructor. 
 
