@@ -2,7 +2,7 @@ Window from image class is used to create windows entirely with images.
 
 _Example:_
 
-![](https://github.com/TheAIR20/Anvil/blob/master/images/WindowFromImageExample.png)
+![](http://airlegend.github.io/Anvil/example-images/WindowFromImageExample.png)
 
 
 This class uses a "sub-class" called _ImagePanel_ which stands for creating a Panel from an image. In the constructor of WindowFromImage class, an ImagePanel object is created and added to the frame.
