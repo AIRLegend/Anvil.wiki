@@ -2,7 +2,7 @@ This class can be used for getting information from the user, and access to it.
 
 _Example:_
 
-![](https://github.com/TheAIR20/Anvil/blob/master/images/DataInputExample.png)
+![](http://airlegend.github.io/Anvil/example-images/DataInputExample.png)
 
 
 ## **Methods:**
