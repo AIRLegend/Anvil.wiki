@@ -2,7 +2,7 @@ Menu class can be used for creating a simple window with various buttons (Option
 
 _Example:_
 
-![](https://github.com/TheAIR20/Anvil/blob/master/images/MenuExample.png)
+![](http://airlegend.github.io/Anvil/example-images/MenuExample.png)
 
 
 ### **Available methods:**
